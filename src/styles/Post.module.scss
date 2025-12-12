@@ -1,0 +1,61 @@
+
+
+.container {
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 20px;
+    font-family: "Raleway", sans-serif;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+}
+
+.container a {
+    color: #808080;
+    transition: color .3s ease;
+    text-decoration: none;
+}
+
+.container a:hover {
+    color: #000
+}
+
+.title {
+    margin: 10px 0;
+    font-size: 22px;
+}
+
+.comment_title {
+    margin: 20px 0px;
+}
+.comments {
+    list-style: none;
+    padding: 0;
+}
+
+.comment {
+    box-shadow: 1px 4px 8px #0003;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+  .email {
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    .avatar {
+        width: 25px;
+        height: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #666;
+        color: #fff;
+        border-radius: 20px;
+    }
+  }
+}

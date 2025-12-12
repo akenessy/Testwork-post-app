@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.previous a,
+.next a,
+.break a {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.previous a:hover,
+.next a:hover,
+.break a:hover {
+  opacity: 0.5;
+}

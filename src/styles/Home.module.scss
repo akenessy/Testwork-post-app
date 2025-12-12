@@ -1,0 +1,92 @@
+
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+  font-family: "Raleway", sans-serif;
+}
+
+.home_title {
+    margin-bottom: 10px;
+}
+
+.searchForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+
+  input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #b4b4b4;
+    border-radius: 10px;;
+  }
+
+  button {
+    padding: 8px 20px;
+    border: 1px solid #b4b4b4;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: opacity .3s ease;
+
+    &:hover {
+        opacity: 0.5;
+    }
+  }
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  border: 1px solid #b4b4b4;
+  padding: 10px;
+  border-radius: 10px;
+
+  .title {
+    font-weight: 600;
+    text-decoration: none;
+    color: #333;
+  }
+
+  .desc {
+    margin-top: 4px;
+    color: #666;
+  }
+}
+
+.paginator {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  list-style: none;
+  padding: 12px 0;
+
+}
+
+.pageLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    width: 25px;
+    height: 25px;
+    border-radius: 6px;
+    border: 1px solid #b4b4b4;
+    cursor: pointer;
+}
+
+.active {
+  background-color: #b4b4b4;
+  border-radius: 6px;
+  color: white !important;
+  border-color: transparent;
+}
